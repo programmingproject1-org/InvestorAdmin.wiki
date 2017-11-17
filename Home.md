@@ -13,7 +13,7 @@
     * [View user's history](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user's-history)
     * [Edit a user](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Edit-a-user)
     * [Reset a user account](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Reset-a-user-account)
-    * Delete a user
+    * [Delete a user](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Delete-a-user)
 
 * Brokerage fee management
     * Edit brokerage fees
