@@ -26,4 +26,4 @@ The InvestorAdmin website allows Administrators to perform actions on other user
 ## Development Guide
 
 * [Set up the project locally](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Get-the-source-code)
-* [Deploy to Heroku]()
+* [Deploy to Heroku](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Deploy-to-Heroku)
