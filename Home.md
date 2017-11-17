@@ -12,7 +12,7 @@
     * [View user's portfolio](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user's-portfolio)
     * [View user's history](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user's-history)
     * [Edit a user](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Edit-a-user)
-    * Reset a user account balance
+    * Reset a user account
     * Delete a user
 
 * Brokerage fee management
