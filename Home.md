@@ -1,5 +1,7 @@
 # Guides
 
+The InvestorAdmin website allows Administrators to perform actions on other users (Investors and Administrators) such as editing their details, resetting their accounts. It also allows to view the operations performed by the users. It also enables administrators to edit brokerage fees.
+
 * Hosted at: https://fierce-thicket-41705.herokuapp.com/
 
 * Authentication
