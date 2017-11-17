@@ -17,7 +17,7 @@
         * [Delete a user](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Delete-a-user)
 
 * Brokerage fee management
-    * Edit brokerage fees
+    * [Edit brokerage fees](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Edit-brokerage-fees)
 
 
 
