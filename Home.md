@@ -4,7 +4,7 @@
 
 * Authentication
     * [Sign in](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Sign-in)
-    * Sign out
+    * [Sign out](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Sign-out)
 
 * User management
     * View all users
