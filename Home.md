@@ -1,9 +1,9 @@
-Guides
+# Guides
 
 * Hosted at: https://fierce-thicket-41705.herokuapp.com/
 
 * Authentication
-    * Sign in
+    * [Sign in]
     * Sign out
 
 * User management
