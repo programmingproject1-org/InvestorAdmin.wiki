@@ -7,7 +7,7 @@
     * [Sign out](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Sign-out)
 
 * User management
-    * View all users
+    * [View all users](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-all-users)
     * View user details
     * View user's portfolio
     * View user's history
