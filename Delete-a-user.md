@@ -4,7 +4,7 @@ The Danger Zone contains the Delete user feature which allows to delete a user. 
 
 ## Large viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/delete%20user/deleteuserlarge.png)
+![](wiki/img/delete%20user/deleteuserlarge.png)
 
 ## Small viewports
 
