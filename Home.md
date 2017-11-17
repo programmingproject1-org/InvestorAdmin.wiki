@@ -9,7 +9,7 @@
 * User management
     * [View all users](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-all-users)
     * [View user details](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user-details)
-    * View user's portfolio
+    * [View user's portfolio](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-a-user's-portfolio)
     * View user's history
     * Edit a user
     * Reset a user account balance
