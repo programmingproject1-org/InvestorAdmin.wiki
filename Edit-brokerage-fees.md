@@ -4,13 +4,13 @@ The Edit Brokerage Fees page allows to edit brokerage fees. The page can be acce
 
 ## Large viewports
 
-![](img/edit%20brokerage%20fee/editfeelarge.png)
+![](img/edit_brokerage_fees/editfeelarge.png)
 
 ## Small viewports
 
-![](img/edit%20brokerage%20fee/smallmenu.png)
+![](img/edit_brokerage_fees/smallmenu.png)
 
-![](img/edit%20brokerage%20fee/editfeesmall.png)
+![](img/edit_brokerage_fees/editfeesmall.png)
 
 # Values
 
@@ -25,9 +25,9 @@ The Variable fields allow to define 3 ranges along with the variable brokerage f
 ## Update
 To save the changes, click on the Save Changes button.
 
-![](img/edit%20brokerage%20fee/savechangesbutton.png)
+![](img/edit_brokerage_fees/savechangesbutton.png)
 
 ## Successful update
 Upon successful update of the brokerage fees, a message acknowledging the update will be shown.
 
-![](img/edit%20brokerage%20fee/editfeessuccess.png)
+![](img/edit_brokerage_fees/editfeessuccess.png)

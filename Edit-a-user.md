@@ -4,11 +4,11 @@ The Edit page allows to edit a user's details - display name, email and access l
 
 ## Large viewports
 
-![](img/edit%20user/editlarge.png)
+![](img/edit_user/editlarge.png)
 
 ## Small viewports
 
-![](img/edit%20user/editsmall.png)
+![](img/edit_user/editsmall.png)
 
 ## Features
 
@@ -16,8 +16,8 @@ You can edit the values in the form and click on the Save Changes button to upda
 
 ### Failed update
 
-![](img/edit%20user/editfailure.png)
+![](img/edit_user/editfailure.png)
 
 ### Successful update
 
-![](img/edit%20user/editsuccess.png)
+![](img/edit_user/editsuccess.png)

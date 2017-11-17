@@ -2,16 +2,16 @@
 
 1. Upon accessing the website without being signed in or after signing out, the user lands on a login page where they can input their email and password to sign in
 
-![Sign in screen](img/sign%20in/signin.png)
+![Sign in screen](img/sign_in/signin.png)
 
 2. Enter the email and the associated password
 
-![Sign in filled](img/sign%20in/signinentereddetails.PNG)
+![Sign in filled](img/sign_in/signinentereddetails.PNG)
 
 3. If the details were incorrect or if the user does not have Administrator access to the system, the page will display a message stating that the authentication was not successful
 
-![Sign in failure](img/sign%20in/signinfailed.png)
+![Sign in failure](img/sign_in/signinfailed.png)
 
 4. If the details were correct and the user does have Administrator access to the system, the website will redirect them to the All Users page
 
-![Sign in success](img/sign%20in/signinredirect.png)
+![Sign in success](img/sign_in/signinredirect.png)

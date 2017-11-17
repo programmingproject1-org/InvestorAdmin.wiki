@@ -4,11 +4,11 @@ The Danger Zone contains the Reset account feature which allows to reset a user'
 
 ## Large viewports
 
-![](img/reset%20account/resetaccountlarge.png)
+![](img/reset_account/resetaccountlarge.png)
 
 ## Small viewports
 
-![](img/reset%20account/resetaccountsmall.png)
+![](img/reset_account/resetaccountsmall.png)
 
 ## Features
 
@@ -16,8 +16,8 @@ You can reset an account by clicking on the Reset button next to it. A message w
 
 ### Reset button
 
-![](img/reset%20account/resetbutton.png)
+![](img/reset_account/resetbutton.png)
 
 ### Successful reset
 
-![](img/reset%20account/resetsuccess.png)
+![](img/reset_account/resetsuccess.png)

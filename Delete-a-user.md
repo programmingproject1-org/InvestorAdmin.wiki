@@ -4,11 +4,11 @@ The Danger Zone contains the Delete user feature which allows to delete a user. 
 
 ## Large viewports
 
-![](img/delete%20user/deleteuserlarge.png)
+![](img/delete_user/deleteuserlarge.png)
 
 ## Small viewports
 
-![](img/delete%20user/deleteusersmall.png)
+![](img/delete_user/deleteusersmall.png)
 
 ## Features
 
@@ -16,8 +16,8 @@ You can delete a user by clicking on the Delete User button in the Danger Zone. 
 
 ### Delete User button
 
-![](img/delete%20user/deleteuserbutton.png)
+![](img/delete_user/deleteuserbutton.png)
 
 ### Successful reset
 
-![](img/delete%20user/deleteusersuccess.png)
+![](img/delete_user/deleteusersuccess.png)
