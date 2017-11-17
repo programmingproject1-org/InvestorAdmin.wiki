@@ -1,0 +1,22 @@
+Guides
+
+* Hosted at: https://fierce-thicket-41705.herokuapp.com/
+
+* Authentication
+    * Sign in
+    * Sign out
+
+* User management
+    * View all users
+    * View user details
+    * View user's portfolio
+    * View user's history
+    * Edit a user
+    * Reset a user account balance
+    * Delete a user
+
+* Brokerage fee management
+    * Edit brokerage fees
+
+
+
