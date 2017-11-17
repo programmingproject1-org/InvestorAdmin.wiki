@@ -6,6 +6,8 @@
 
 2. Enter the email and the associated password
 
+![Sign in filled](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/sign%20in/signinentereddetails.PNG)
+
 3. If the details were incorrect or if the user does not have Administrator access to the system, the page will display a message stating that the authentication was not successful
 
 ![Sign in failure](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/sign%20in/signinfailed.png)
