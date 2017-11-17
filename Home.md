@@ -3,7 +3,7 @@
 * Hosted at: https://fierce-thicket-41705.herokuapp.com/
 
 * Authentication
-    * [Sign in]
+    * [Sign in](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Sign-in)
     * Sign out
 
 * User management
