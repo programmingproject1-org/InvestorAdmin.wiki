@@ -1,0 +1,15 @@
+* Authentication
+* [Sign in](Sign-in)
+* [Sign out](Sign-out)
+* [View all users](View-all-users)
+* [User Actions](User-actions)
+    * [View user details](View-user-details)
+    * [View user's portfolio](View-user-portfolio)
+    * [View user's history](View-user-history)
+    * [Edit a user](Edit-a-user)
+    * [Reset a user account](Reset-a-user-account)
+    * [Delete a user](Delete-a-user)
+* Brokerage fee management
+    * [Edit brokerage fees](Edit-brokerage-fees)
+* [Set up the project locally](Get-the-source-code)
+* [Deploy to Heroku](Deploy-to-Heroku)
