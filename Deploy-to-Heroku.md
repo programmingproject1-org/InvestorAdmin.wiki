@@ -37,3 +37,5 @@ Next, it’s time to deploy to Heroku:
 Run:
 
     $ heroku config:set SESSION_SECURE_COOKIE=true
+
+Note that the Heroku official instructions also recommend trusting Heroku's load balancer to prevent SSL issues but it is not required to follow that step as trusting the load balancer is handled by the `TrustProxies.php` Middleware in the project.
