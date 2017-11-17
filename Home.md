@@ -25,7 +25,7 @@ The InvestorAdmin website allows Administrators to perform actions on other user
 
 ## Development Guide
 
-* Get the source code
+* [Get the source code](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Get-the-source-code)
 * Initialize Laravel project
 * Deploy to Heroku
 
