@@ -4,8 +4,8 @@ The Portfolio page allows to view the current positions held by a given user. Th
 
 ## Large viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/portfolio/portfoliolarge.png)
+![](img/portfolio/portfoliolarge.png)
 
 ## Small viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/portfolio/portfoliosmall.png)
+![](img/portfolio/portfoliosmall.png)

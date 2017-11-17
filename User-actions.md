@@ -6,12 +6,12 @@ You can use the sidebar on large viewports or the menu on small viewports to acc
 
 ## Large viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/user%20actions/useractionslarge.png)
+![](img/user%20actions/useractionslarge.png)
 
 ## Small viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/user%20actions/useractionssmall.png)
+![](img/user%20actions/useractionssmall.png)
 
 You can go back to the View all users page by clicking on the Back button from any of the user action pages.
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/user%20actions/backbutton.png)
+![](img/user%20actions/backbutton.png)

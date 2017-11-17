@@ -8,8 +8,8 @@ It can also be accessed from the sidebar on large viewports and from the menu on
 
 ## Large viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/user%20details/overview.png)
+![](img/user%20details/overview.png)
 
 ## Small viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/user%20details/overviewsmall.png)
+![](img/user%20details/overviewsmall.png)

@@ -4,11 +4,11 @@ The Edit page allows to edit a user's details - display name, email and access l
 
 ## Large viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/edit%20user/editlarge.png)
+![](img/edit%20user/editlarge.png)
 
 ## Small viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/edit%20user/editsmall.png)
+![](img/edit%20user/editsmall.png)
 
 ## Features
 
@@ -16,8 +16,8 @@ You can edit the values in the form and click on the Save Changes button to upda
 
 ### Failed update
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/edit%20user/editfailure.png)
+![](img/edit%20user/editfailure.png)
 
 ### Successful update
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/edit%20user/editsuccess.png)
+![](img/edit%20user/editsuccess.png)

@@ -4,8 +4,8 @@ The User History page allows to view the history of a user account, such as the 
 
 ## Large viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/history/historylarge.png)
+![](img/history/historylarge.png)
 
 ## Small viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/history/historysmall.png)
+![](img/history/historysmall.png)

@@ -8,7 +8,7 @@ The Danger Zone contains the Delete user feature which allows to delete a user. 
 
 ## Small viewports
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/delete%20user/deleteusersmall.png)
+![](img/delete%20user/deleteusersmall.png)
 
 ## Features
 
@@ -16,8 +16,8 @@ You can delete a user by clicking on the Delete User button in the Danger Zone. 
 
 ### Delete User button
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/delete%20user/deleteuserbutton.png)
+![](img/delete%20user/deleteuserbutton.png)
 
 ### Successful reset
 
-![](https://github.com/programmingproject1-org/InvestorAdmin/blob/master/wiki/img/delete%20user/deleteusersuccess.png)
+![](img/delete%20user/deleteusersuccess.png)

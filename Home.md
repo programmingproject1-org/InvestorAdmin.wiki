@@ -7,23 +7,23 @@ The InvestorAdmin website allows Administrators to perform actions on other user
 * Hosted at: https://fierce-thicket-41705.herokuapp.com/
 
 * Authentication
-    * [Sign in](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Sign-in)
-    * [Sign out](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Sign-out)
+    * [Sign in](Sign-in)
+    * [Sign out](Sign-out)
 
 * User management
-    * [View all users](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-all-users)
-    * [User Actions](https://github.com/programmingproject1-org/InvestorAdmin/wiki/User-actions)
-        * [View user details](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user-details)
-        * [View user's portfolio](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user-portfolio)
-        * [View user's history](https://github.com/programmingproject1-org/InvestorAdmin/wiki/View-user-history)
-        * [Edit a user](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Edit-a-user)
-        * [Reset a user account](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Reset-a-user-account)
-        * [Delete a user](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Delete-a-user)
+    * [View all users](View-all-users)
+    * [User Actions](User-actions)
+        * [View user details](View-user-details)
+        * [View user's portfolio](View-user-portfolio)
+        * [View user's history](View-user-history)
+        * [Edit a user](Edit-a-user)
+        * [Reset a user account](Reset-a-user-account)
+        * [Delete a user](Delete-a-user)
 
 * Brokerage fee management
-    * [Edit brokerage fees](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Edit-brokerage-fees)
+    * [Edit brokerage fees](Edit-brokerage-fees)
 
 ## Development Guide
 
-* [Set up the project locally](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Get-the-source-code)
-* [Deploy to Heroku](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Deploy-to-Heroku)
+* [Set up the project locally](Get-the-source-code)
+* [Deploy to Heroku](Deploy-to-Heroku)
