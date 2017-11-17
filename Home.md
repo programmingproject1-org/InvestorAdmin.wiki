@@ -1,5 +1,7 @@
 # Guides
 
+## User Manual
+
 The InvestorAdmin website allows Administrators to perform actions on other users (Investors and Administrators) such as editing their details, resetting their accounts. It also allows to view the operations performed by the users. It also enables administrators to edit brokerage fees.
 
 * Hosted at: https://fierce-thicket-41705.herokuapp.com/
@@ -21,5 +23,9 @@ The InvestorAdmin website allows Administrators to perform actions on other user
 * Brokerage fee management
     * [Edit brokerage fees](https://github.com/programmingproject1-org/InvestorAdmin/wiki/Edit-brokerage-fees)
 
+## Development Guide
 
+* Get the source code
+* Initialize Laravel project
+* Deploy to Heroku
 
